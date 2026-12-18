@@ -120,6 +120,11 @@ cc_library_static {
     ],
 }
 
+cc_defaults {
+    name: "vendor_init_defaults",
+    whole_static_libs: ["vendor_init"],
+}
+
 libinit_cc_defaults {
     name: "init_defaults",
     sanitize: {
